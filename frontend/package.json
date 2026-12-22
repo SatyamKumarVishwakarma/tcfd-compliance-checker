@@ -1,0 +1,22 @@
+{
+  "name": "tcfd-compliance-calculator",
+  "version": "1.0.0",
+  "description": "TCFD Compliance Calculator - Single-page assessment tool",
+  "main": "src/index.html",
+  "scripts": {
+    "start": "http-server ./src -p 8650 -c-1",
+    "build": "echo 'No build step needed for static HTML'"
+  },
+  "keywords": [
+    "TCFD",
+    "compliance",
+    "ESG",
+    "climate",
+    "disclosure"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
